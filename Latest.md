@@ -1,17 +1,17 @@
 # Latest Autobuilds
 
-[linux64-gpl-7.1](https://github.com/nekotrix/FFmpeg-Builds-SVT-AV1-Essential/releases/download/autobuild-2025-10-31-03-21/ffmpeg-n7.1.2-7-g24c44c34dc-linux64-gpl-7.1.tar.xz)
+[linux64-gpl-7.1](https://github.com/nekotrix/FFmpeg-Builds-SVT-AV1-Essential/releases/download/autobuild-2025-11-01-03-31/ffmpeg-n7.1.2-7-g24c44c34dc-linux64-gpl-7.1.tar.xz)
 
-[linux64-gpl-shared-7.1](https://github.com/nekotrix/FFmpeg-Builds-SVT-AV1-Essential/releases/download/autobuild-2025-10-31-03-21/ffmpeg-n7.1.2-7-g24c44c34dc-linux64-gpl-shared-7.1.tar.xz)
+[linux64-gpl-shared-7.1](https://github.com/nekotrix/FFmpeg-Builds-SVT-AV1-Essential/releases/download/autobuild-2025-11-01-03-31/ffmpeg-n7.1.2-7-g24c44c34dc-linux64-gpl-shared-7.1.tar.xz)
 
-[linux64-gpl-shared](https://github.com/nekotrix/FFmpeg-Builds-SVT-AV1-Essential/releases/download/autobuild-2025-10-31-03-21/ffmpeg-N-121583-g4348bde2d2-linux64-gpl-shared.tar.xz)
+[linux64-gpl-shared](https://github.com/nekotrix/FFmpeg-Builds-SVT-AV1-Essential/releases/download/autobuild-2025-11-01-03-31/ffmpeg-N-121584-ge59d964a3c-linux64-gpl-shared.tar.xz)
 
-[linux64-gpl](https://github.com/nekotrix/FFmpeg-Builds-SVT-AV1-Essential/releases/download/autobuild-2025-10-31-03-21/ffmpeg-N-121583-g4348bde2d2-linux64-gpl.tar.xz)
+[linux64-gpl](https://github.com/nekotrix/FFmpeg-Builds-SVT-AV1-Essential/releases/download/autobuild-2025-11-01-03-31/ffmpeg-N-121584-ge59d964a3c-linux64-gpl.tar.xz)
 
-[win64-gpl-7.1](https://github.com/nekotrix/FFmpeg-Builds-SVT-AV1-Essential/releases/download/autobuild-2025-10-31-03-21/ffmpeg-n7.1.2-7-g24c44c34dc-win64-gpl-7.1.zip)
+[win64-gpl-7.1](https://github.com/nekotrix/FFmpeg-Builds-SVT-AV1-Essential/releases/download/autobuild-2025-11-01-03-31/ffmpeg-n7.1.2-7-g24c44c34dc-win64-gpl-7.1.zip)
 
-[win64-gpl-shared-7.1](https://github.com/nekotrix/FFmpeg-Builds-SVT-AV1-Essential/releases/download/autobuild-2025-10-31-03-21/ffmpeg-n7.1.2-7-g24c44c34dc-win64-gpl-shared-7.1.zip)
+[win64-gpl-shared-7.1](https://github.com/nekotrix/FFmpeg-Builds-SVT-AV1-Essential/releases/download/autobuild-2025-11-01-03-31/ffmpeg-n7.1.2-7-g24c44c34dc-win64-gpl-shared-7.1.zip)
 
-[win64-gpl-shared](https://github.com/nekotrix/FFmpeg-Builds-SVT-AV1-Essential/releases/download/autobuild-2025-10-31-03-21/ffmpeg-N-121583-g4348bde2d2-win64-gpl-shared.zip)
+[win64-gpl-shared](https://github.com/nekotrix/FFmpeg-Builds-SVT-AV1-Essential/releases/download/autobuild-2025-11-01-03-31/ffmpeg-N-121584-ge59d964a3c-win64-gpl-shared.zip)
 
-[win64-gpl](https://github.com/nekotrix/FFmpeg-Builds-SVT-AV1-Essential/releases/download/autobuild-2025-10-31-03-21/ffmpeg-N-121583-g4348bde2d2-win64-gpl.zip)
+[win64-gpl](https://github.com/nekotrix/FFmpeg-Builds-SVT-AV1-Essential/releases/download/autobuild-2025-11-01-03-31/ffmpeg-N-121584-ge59d964a3c-win64-gpl.zip)
