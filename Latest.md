@@ -1,17 +1,17 @@
 # Latest Autobuilds
 
-[linux64-gpl-8.0](https://github.com/nekotrix/FFmpeg-Builds-SVT-AV1-Essential/releases/download/autobuild-2026-06-05-05-43/ffmpeg-n8.0.2-11-g1e4ea2ec97-linux64-gpl-8.0.tar.xz)
+[linux64-gpl-8.0](https://github.com/nekotrix/FFmpeg-Builds-SVT-AV1-Essential/releases/download/autobuild-2026-06-06-06-05/ffmpeg-n8.0.2-11-g1e4ea2ec97-linux64-gpl-8.0.tar.xz)
 
-[linux64-gpl-shared-8.0](https://github.com/nekotrix/FFmpeg-Builds-SVT-AV1-Essential/releases/download/autobuild-2026-06-05-05-43/ffmpeg-n8.0.2-11-g1e4ea2ec97-linux64-gpl-shared-8.0.tar.xz)
+[linux64-gpl-shared-8.0](https://github.com/nekotrix/FFmpeg-Builds-SVT-AV1-Essential/releases/download/autobuild-2026-06-06-06-05/ffmpeg-n8.0.2-11-g1e4ea2ec97-linux64-gpl-shared-8.0.tar.xz)
 
-[linux64-gpl-shared](https://github.com/nekotrix/FFmpeg-Builds-SVT-AV1-Essential/releases/download/autobuild-2026-06-05-05-43/ffmpeg-N-124833-g56124f1e68-linux64-gpl-shared.tar.xz)
+[linux64-gpl-shared](https://github.com/nekotrix/FFmpeg-Builds-SVT-AV1-Essential/releases/download/autobuild-2026-06-06-06-05/ffmpeg-N-124841-gb355200263-linux64-gpl-shared.tar.xz)
 
-[linux64-gpl](https://github.com/nekotrix/FFmpeg-Builds-SVT-AV1-Essential/releases/download/autobuild-2026-06-05-05-43/ffmpeg-N-124833-g56124f1e68-linux64-gpl.tar.xz)
+[linux64-gpl](https://github.com/nekotrix/FFmpeg-Builds-SVT-AV1-Essential/releases/download/autobuild-2026-06-06-06-05/ffmpeg-N-124841-gb355200263-linux64-gpl.tar.xz)
 
-[win64-gpl-8.0](https://github.com/nekotrix/FFmpeg-Builds-SVT-AV1-Essential/releases/download/autobuild-2026-06-05-05-43/ffmpeg-n8.0.2-11-g1e4ea2ec97-win64-gpl-8.0.zip)
+[win64-gpl-8.0](https://github.com/nekotrix/FFmpeg-Builds-SVT-AV1-Essential/releases/download/autobuild-2026-06-06-06-05/ffmpeg-n8.0.2-11-g1e4ea2ec97-win64-gpl-8.0.zip)
 
-[win64-gpl-shared-8.0](https://github.com/nekotrix/FFmpeg-Builds-SVT-AV1-Essential/releases/download/autobuild-2026-06-05-05-43/ffmpeg-n8.0.2-11-g1e4ea2ec97-win64-gpl-shared-8.0.zip)
+[win64-gpl-shared-8.0](https://github.com/nekotrix/FFmpeg-Builds-SVT-AV1-Essential/releases/download/autobuild-2026-06-06-06-05/ffmpeg-n8.0.2-11-g1e4ea2ec97-win64-gpl-shared-8.0.zip)
 
-[win64-gpl-shared](https://github.com/nekotrix/FFmpeg-Builds-SVT-AV1-Essential/releases/download/autobuild-2026-06-05-05-43/ffmpeg-N-124833-g56124f1e68-win64-gpl-shared.zip)
+[win64-gpl-shared](https://github.com/nekotrix/FFmpeg-Builds-SVT-AV1-Essential/releases/download/autobuild-2026-06-06-06-05/ffmpeg-N-124841-gb355200263-win64-gpl-shared.zip)
 
-[win64-gpl](https://github.com/nekotrix/FFmpeg-Builds-SVT-AV1-Essential/releases/download/autobuild-2026-06-05-05-43/ffmpeg-N-124833-g56124f1e68-win64-gpl.zip)
+[win64-gpl](https://github.com/nekotrix/FFmpeg-Builds-SVT-AV1-Essential/releases/download/autobuild-2026-06-06-06-05/ffmpeg-N-124841-gb355200263-win64-gpl.zip)
